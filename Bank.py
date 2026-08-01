@@ -125,6 +125,8 @@ def login():
     pin_entry = tk.Entry(window, show="*", width=30)
     pin_entry.pack()
 
+
+
     def verify():
 
         account = account_entry.get()
@@ -150,7 +152,14 @@ def login():
             messagebox.showerror(
                 "Error",
                 "Invalid Account Number or PIN"
+                
             )
+    tk.Button(
+    window,
+    text="Login",
+    width=20,
+    command=verify).pack(pady=20)
+
 def dashboard(account_no, name):
 
     dash = tk.Toplevel(root)

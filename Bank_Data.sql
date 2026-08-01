@@ -8,3 +8,7 @@ CREATE TABLE accounts (
     phone VARCHAR(10),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+SELECT * FROM accounts;
+SET SQL_SAFE_UPDATES = 0;
+DELETE FROM accounts
+WHERE account_no = 1000000;
